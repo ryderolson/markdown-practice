@@ -5,4 +5,3 @@ To me markdown is an easy way to right code. before this class I had no idea wha
 ##Question 1
 
 Markdown was designed for web writers producing HTML. But it has spread far beyond that context, into note-taking, documentation, academic writing, and AI training data and AI output format. How do tools and formats exceed their original design intentions? What happens when a format becomes infrastructural?
-
